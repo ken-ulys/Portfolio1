@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="titre">Mon Portfolio</h1>
+    
+        <Header>
+         <nav>
+             <ul>
+                 <li><a href="#propos">A propos de moi</a></li>
+                 <li><a href="#competence">Mes compétences</a></li>
+                 <li><a href="#projet">Mes projets</a></li>
+                 <li><a href="#contact">Mon contact</a></li>
+             </ul>
+         </nav>
+        </Header>
+
+    <section class="section1"> 
+        <em  id="nom">Je suis GNIMASSOU H.K. Ulys</em> <br>
+
+         <button class="button" onclick="button1()">À propos de moi</button>
+         <button class="button" onclick="button2()">Mes compétences</button>
+         <button class="button" onclick="button3()">Mes projets</button>
+         <button class="button" onclick="button4()">Me contacter</button><br>
+         <button class="button">
+           <a href="CV_Ulys.pdf" download>Télécharger mon CV</a></button>
+    </section> <br><br><br>
+    
+<section class="section2"> <strong style="color: blue; text-decoration: underline;" id="propos">
+        À propos de moi</strong>
+    <br>Etudiant en première année de statistique appliquée à l'ENSPD à l'université de Parakou,<br>
+passionné par l'analyse de données et le développement web, rigoureux et analytique, <br>
+je cherche à appliquer mes compétences techniques pour contribuer à des projets de <br>
+dévelopemment et d'innovation numérique.
+
+</section><br>
+    
+<section class="section3">
+    <strong style="color: blue; text-decoration: underline;" id="competence">Mes compétences</strong><br>
+    Analyse de données (R); programmation en R; <br>
+Programmation en HTML,CSS et JavaScript; <br>
+statistique descriptives et inférentielles; Maitrise d'Excel; <br>
+Progammation en language C<br>
+<input type="range" name="" id="" disabled>
+
+</section><br>
+
+<section class="section4">
+    <strong style="color: blue; text-decoration: underline;;" id="projet">Mes projets</strong><br>
+    <ul>
+        Réalisation des activités suivantes:
+        <li>Activité semaine 1: Introduction aux web</li>
+        <li>Activité semaine 2: Introduction au language de balisage HTML </li>
+        <li>Activité semaine 3: Introduction aux feuilles de style CSS</li>
+        <li>Activité semaine 4: Introduction au JavaScript</li>
+        <li>Activité semaine 5: Formulaires et objets</li>
+    </ul>
+    <br><br>
+    
+</section><br><br>
+<strong style="color: blue; text-decoration: underline;" id="contact">Me contacter</strong><br>
+<section>
+    Mail : ulys2024@gmail.com <br>
+    Tel: +229 0147806470 <br>
+    Parakou <br>
+<br>
+    <form name="myform"  onsubmit=" return validerFormulaire()">
+        <label for="name">Votre Nom</label><br>
+        <input type="text" id="name"><br>
+        <label for="mail">Email</label><br>
+        <input type="email" name="email" id="email"><br>
+        <label for="message">Message</label><br>
+        <input type="text" id="message"><br>
+        
+        <button type="submit" style="font-size: 19px;" ><a href="mailto:ulys2024@gmail.com">Envoyer</a></button>
+    </form>
+</section><br><br>
+
+
+<button onclick="button5()"> Aller en haut de la page</a></button>
+
+<script src="script.js"></script>
+</body>
+</html>
